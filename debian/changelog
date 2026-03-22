@@ -1,0 +1,6 @@
+gtkmm4 (4.12.0-1) unstable; urgency=medium
+
+  * Empacotamento a partir do código-fonte para satisfazer
+    dependência de versão do wf-shell (>= 4.12).
+
+ -- Seu Nome <voce@email.com>  Sat, 21 Mar 2026 00:00:00 +0000

@@ -1,0 +1,4 @@
+usr/include/gtkmm-4.0/*
+usr/lib/*/libgtkmm-4.0.so
+usr/lib/*/gtkmm-4.0/*
+usr/lib/*/pkgconfig/gtkmm-4.0.pc

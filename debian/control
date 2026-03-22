@@ -1,0 +1,51 @@
+Source: gtkmm4
+Section: libs
+Priority: optional
+Maintainer: Seu Nome <voce@email.com>
+Build-Depends:
+ debhelper-compat (= 13),
+ meson (>= 0.55.0),
+ ninja-build,
+ pkg-config,
+ mm-common,
+ libgtk-4-dev (>= 4.12),
+ libglibmm-2.68-dev,
+ libcairomm-1.16-dev,
+ libpangomm-2.48-dev,
+ libsigc++-3.0-dev,
+ python3
+Standards-Version: 4.6.2
+Rules-Requires-Root: no
+
+Package: libgtkmm-4.0-1
+Architecture: any
+Depends:
+ ${shlibs:Depends},
+ ${misc:Depends}
+Conflicts: libgtkmm-4.0-1
+Replaces: libgtkmm-4.0-1
+Description: Wrapper C++ do GTK4 (versão nova)
+ gtkmm é o wrapper C++ oficial do GTK4, usado para desenvolver
+ interfaces gráficas em C++.
+ .
+ Este pacote contém a biblioteca compartilhada.
+
+Package: libgtkmm-4.0-dev
+Architecture: any
+Section: libdevel
+Depends:
+ libgtkmm-4.0-1 (= ${binary:Version}),
+ libgtk-4-dev,
+ libglibmm-2.68-dev,
+ libcairomm-1.16-dev,
+ libpangomm-2.48-dev,
+ libsigc++-3.0-dev,
+ ${misc:Depends}
+Conflicts: libgtkmm-4.0-dev
+Replaces: libgtkmm-4.0-dev
+Description: Arquivos de desenvolvimento do gtkmm4
+ gtkmm é o wrapper C++ oficial do GTK4, usado para desenvolver
+ interfaces gráficas em C++.
+ .
+ Este pacote contém os headers e arquivos necessários para compilar
+ software que depende do gtkmm4, como o wf-shell.
